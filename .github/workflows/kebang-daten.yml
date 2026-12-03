@@ -1,0 +1,21 @@
+name: Kẻ-Bàng-Daten holen
+on:
+  push:
+    paths: ['.github/workflows/kebang-daten.yml','werkzeug/kebang_daten.py']
+  schedule:
+    - cron: '43 3 * * 5'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p kebang/daten && python3 werkzeug/kebang_daten.py
+      - run: |
+          git config user.name "kebang-daten"
+          git config user.email "kebang-daten@users.noreply.github.com"
+          git add kebang/daten
+          git diff --cached --quiet || { git commit -m "Kẻ-Bàng-Daten aktualisiert"; git pull --rebase origin main; git push; }

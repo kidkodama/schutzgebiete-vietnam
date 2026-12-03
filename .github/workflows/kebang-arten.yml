@@ -1,0 +1,21 @@
+name: Kẻ-Bàng-Arten holen
+on:
+  push:
+    paths: ['.github/workflows/kebang-arten.yml','werkzeug/kebang_voegel.py','werkzeug/kebang_schlangen.py','werkzeug/kebang_gift_pflanzen.py']
+  schedule:
+    - cron: '7 5 * * 5'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p kebang/daten && python3 werkzeug/kebang_voegel.py && python3 werkzeug/kebang_schlangen.py && python3 werkzeug/kebang_gift_pflanzen.py
+      - run: |
+          git config user.name "kebang-daten"
+          git config user.email "kebang-daten@users.noreply.github.com"
+          git add kebang/daten
+          git diff --cached --quiet || { git commit -m "Kẻ-Bàng-Arten aktualisiert"; git pull --rebase origin main; git push; }
