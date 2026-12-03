@@ -1,0 +1,32 @@
+=== sapa-ipad
+st-natur 16 Einträge geladen.
+st-voegel Vogelsichtungen: 17.941 an 493 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-schlangen Schlangensichtungen: 280 an 86 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-wdpa 3 Gebiete geladen.
+st-stadt 703 Straßenabschnitte geladen.
+st-orte Sehenswertes: 85 · Alltag: 180 · Viertel und Verkehr: 98
+Zähler {"park":10,"garten":0,"wasser":5,"zoo":0,"reservat":1,"voegel":493,"schlangen":86,"wdpa":3,"ruhig":4,"routen":1,"wege":1529,"viertel":79,"strasse":703,"verkehr":17,"bahn":0,"sehen":80,"markt":21,"gesund":17,"amt":23,"unterkunft":119}
+Gipfel Đinh Núi Phan Xi PhăngGipfel · 3147.3 m EnglischFansipan Mountain Peak Der Fansipan ist ein Berg im Hoàng-Liên-Sơn-Gebirge. Mit einer Höhe von 3143 m ist er sowohl der höchste Gipfel Vietnams wie auch Indochinas. Er wird daher auch als "Dachgiebel Indochinas" bezeichnet. Wikipedia (de)OpenStreetMapI
+Wandern 1 Wanderrouten · 20 benannte Wege, 1.529 Wegstücke insgesamt. Eintrag antippen: Weg wird auf der Karte hervorgehoben, mit GPX-Datei und Details.
+Banner Sin Chai6,4 km · Schwierigkeit nicht angegebenQuelle: OpenStreetMapGPX speichernDetailsAusblenden
+Gift 58 Arten in 8 Gruppen. Gruppe öffnen für Verhalten, Vorbeugung und Erste Hilfe. Stand 2026-12-01.
+ Art  Chinese Green Tree Viper LC Trimeresurus stejnegeri · Squamata · Viperidae Trimeresurus stejnegeri is a species of venomous pit viper endemic to Asia. Two subspecies are currently recognized, includi
+Pflanzen 3.273 Pflanzenarten aus 19.009 Nachweisen um Sa Pa. Stand 2026-12-01.
+ Bilder {"n":72,"mit":8}
+Fehlgeschlagene Abrufe {"de.wikipedia.org 404":10,"en.wikipedia.org 404":5}
+=== sapa-iphone
+st-natur 16 Einträge geladen.
+st-voegel Vogelsichtungen: 17.941 an 493 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-schlangen Schlangensichtungen: 280 an 86 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-wdpa 3 Gebiete geladen.
+st-stadt 703 Straßenabschnitte geladen.
+st-orte Sehenswertes: 85 · Alltag: 180 · Viertel und Verkehr: 98
+Zähler {"park":10,"garten":0,"wasser":5,"zoo":0,"reservat":1,"voegel":493,"schlangen":86,"wdpa":3,"ruhig":4,"routen":1,"wege":1529,"viertel":79,"strasse":703,"verkehr":17,"bahn":0,"sehen":80,"markt":21,"gesund":17,"amt":23,"unterkunft":119}
+Gipfel Đinh Núi Phan Xi PhăngGipfel · 3147.3 m EnglischFansipan Mountain Peak Der Fansipan ist ein Berg im Hoàng-Liên-Sơn-Gebirge. Mit einer Höhe von 3143 m ist er sowohl der höchste Gipfel Vietnams wie auch Indochinas. Er wird daher auch als "Dachgiebel Indochinas" bezeichnet. Wikipedia (de)OpenStreetMapI
+Wandern 1 Wanderrouten · 20 benannte Wege, 1.529 Wegstücke insgesamt. Eintrag antippen: Weg wird auf der Karte hervorgehoben, mit GPX-Datei und Details.
+Banner Sin Chai6,4 km · Schwierigkeit nicht angegebenQuelle: OpenStreetMapGPX speichernDetailsAusblenden
+Gift 58 Arten in 8 Gruppen. Gruppe öffnen für Verhalten, Vorbeugung und Erste Hilfe. Stand 2026-12-01.
+ Art  Chinese Green Tree Viper LC Trimeresurus stejnegeri · Squamata · Viperidae Trimeresurus stejnegeri is a species of venomous pit viper endemic to Asia. Two subspecies are currently recognized, includi
+Pflanzen 3.273 Pflanzenarten aus 19.009 Nachweisen um Sa Pa. Stand 2026-12-01.
+ Bilder {"n":72,"mit":4}
+Fehlgeschlagene Abrufe {"de.wikipedia.org 404":9,"en.wikipedia.org 404":7}
