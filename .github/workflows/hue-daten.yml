@@ -1,0 +1,21 @@
+name: Huế-Daten holen
+on:
+  push:
+    paths: ['.github/workflows/hue-daten.yml','werkzeug/hue_daten.py']
+  schedule:
+    - cron: '49 3 * * 6'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p hue/daten && python3 werkzeug/hue_daten.py
+      - run: |
+          git config user.name "hue-daten"
+          git config user.email "hue-daten@users.noreply.github.com"
+          git add hue/daten
+          git diff --cached --quiet || { git commit -m "Huế-Daten aktualisiert"; git pull --rebase origin main; git push; }
