@@ -1,0 +1,32 @@
+=== hue-ipad
+st-natur 77 Einträge geladen.
+st-voegel Vogelsichtungen: 18.467 an 775 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-schlangen Schlangensichtungen: 118 an 88 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-wdpa 12 Gebiete geladen.
+st-stadt 1747 Straßenabschnitte geladen.
+st-orte Sehenswertes: 383 · Alltag: 160 · Viertel und Verkehr: 262
+Zähler {"park":16,"garten":0,"wasser":57,"zoo":0,"reservat":4,"voegel":775,"schlangen":88,"wdpa":12,"ruhig":1,"routen":0,"wege":2811,"viertel":251,"strasse":1747,"verkehr":10,"bahn":0,"sehen":382,"markt":34,"gesund":43,"amt":20,"unterkunft":63}
+Gipfel KEIN POPUP
+Wandern 0 Wanderrouten · 175 unbenannte Pfade ab 1 km · 20 benannte Wege, 2.811 Wegstücke insgesamt. Eintrag antippen: Weg wird auf der Karte hervorgehoben, mit GPX-Datei und Details.
+Banner Phùng Quán0,8 km · Schwierigkeit nicht angegebenQuelle: OpenStreetMapGPX speichernDetailsAusblenden
+Gift 68 Arten in 8 Gruppen. Gruppe öffnen für Verhalten, Vorbeugung und Erste Hilfe. Stand 2026-12-08.
+ Art  Trimeresurus vogeli LC Trimeresurus vogeli · Squamata · Viperidae Trimeresurus vogeli ist eine Vipernart aus der Gattung der Bambusottern, die auf der Indochinesischen Halbinsel verbreitet ist. Sie w
+Pflanzen 1.000 Pflanzenarten aus 5.896 Nachweisen um Huế. Stand 2026-12-08.
+ Bilder {"n":4,"mit":4}
+Fehlgeschlagene Abrufe {"de.wikipedia.org 404":5,"en.wikipedia.org 404":2}
+=== hue-iphone
+st-natur 77 Einträge geladen.
+st-voegel Vogelsichtungen: 18.467 an 775 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-schlangen Schlangensichtungen: 118 an 88 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-wdpa 12 Gebiete geladen.
+st-stadt 1747 Straßenabschnitte geladen.
+st-orte Sehenswertes: 383 · Alltag: 160 · Viertel und Verkehr: 262
+Zähler {"park":16,"garten":0,"wasser":57,"zoo":0,"reservat":4,"voegel":775,"schlangen":88,"wdpa":12,"ruhig":1,"routen":0,"wege":2811,"viertel":251,"strasse":1747,"verkehr":10,"bahn":0,"sehen":382,"markt":34,"gesund":43,"amt":20,"unterkunft":63}
+Gipfel KEIN POPUP
+Wandern 0 Wanderrouten · 175 unbenannte Pfade ab 1 km · 20 benannte Wege, 2.811 Wegstücke insgesamt. Eintrag antippen: Weg wird auf der Karte hervorgehoben, mit GPX-Datei und Details.
+Banner Phùng Quán0,8 km · Schwierigkeit nicht angegebenQuelle: OpenStreetMapGPX speichernDetailsAusblenden
+Gift 68 Arten in 8 Gruppen. Gruppe öffnen für Verhalten, Vorbeugung und Erste Hilfe. Stand 2026-12-08.
+ Art  Trimeresurus vogeli LC Trimeresurus vogeli · Squamata · Viperidae Trimeresurus vogeli ist eine Vipernart aus der Gattung der Bambusottern, die auf der Indochinesischen Halbinsel verbreitet ist. Sie w
+Pflanzen 1.000 Pflanzenarten aus 5.896 Nachweisen um Huế. Stand 2026-12-08.
+ Bilder {"n":4,"mit":4}
+Fehlgeschlagene Abrufe {"de.wikipedia.org 404":4,"en.wikipedia.org 404":1}

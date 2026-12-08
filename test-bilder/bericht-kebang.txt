@@ -1,0 +1,32 @@
+=== kebang-ipad
+st-natur 27 Einträge geladen.
+st-voegel Vogelsichtungen: 12.395 an 429 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-schlangen Schlangensichtungen: 64 an 29 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-wdpa 2 Gebiete geladen.
+st-stadt 371 Straßenabschnitte geladen.
+st-orte Sehenswertes: 108 · Alltag: 44 · Viertel und Verkehr: 69
+Zähler {"park":1,"garten":1,"wasser":21,"zoo":0,"reservat":4,"voegel":429,"schlangen":29,"wdpa":2,"ruhig":1,"routen":3,"wege":721,"viertel":64,"strasse":371,"verkehr":4,"bahn":0,"sehen":108,"markt":4,"gesund":4,"amt":2,"unterkunft":34}
+Gipfel KEIN POPUP
+Wandern 3 Wanderrouten · 107 unbenannte Pfade ab 1 km · 2 benannte Wege, 721 Wegstücke insgesamt. Eintrag antippen: Weg wird auf der Karte hervorgehoben, mit GPX-Datei und Details.
+Banner Czech That Trail - Secondary trail0,3 km · Schwierigkeit nicht angegebenQuelle: OpenStreetMapGPX speichernDetailsAusblenden
+Gift 40 Arten in 8 Gruppen. Gruppe öffnen für Verhalten, Vorbeugung und Erste Hilfe. Stand 2026-12-04.
+ Art  Chinese Green Tree Viper LC Trimeresurus stejnegeri · Squamata · Viperidae Trimeresurus stejnegeri is a species of venomous pit viper endemic to Asia. Two subspecies are currently recognized, includi
+Pflanzen 969 Pflanzenarten aus 3.219 Nachweisen in Phong Nha–Kẻ Bàng. Stand 2026-12-04.
+ Bilder {"n":6,"mit":5}
+Fehlgeschlagene Abrufe {"de.wikipedia.org 404":9,"en.wikipedia.org 404":5}
+=== kebang-iphone
+st-natur 27 Einträge geladen.
+st-voegel Vogelsichtungen: 12.395 an 429 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-schlangen Schlangensichtungen: 64 an 29 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-wdpa 2 Gebiete geladen.
+st-stadt 371 Straßenabschnitte geladen.
+st-orte Sehenswertes: 108 · Alltag: 44 · Viertel und Verkehr: 69
+Zähler {"park":1,"garten":1,"wasser":21,"zoo":0,"reservat":4,"voegel":429,"schlangen":29,"wdpa":2,"ruhig":1,"routen":3,"wege":721,"viertel":64,"strasse":371,"verkehr":4,"bahn":0,"sehen":108,"markt":4,"gesund":4,"amt":2,"unterkunft":34}
+Gipfel KEIN POPUP
+Wandern 3 Wanderrouten · 107 unbenannte Pfade ab 1 km · 2 benannte Wege, 721 Wegstücke insgesamt. Eintrag antippen: Weg wird auf der Karte hervorgehoben, mit GPX-Datei und Details.
+Banner Czech That Trail - Secondary trail0,3 km · Schwierigkeit nicht angegebenQuelle: OpenStreetMapGPX speichernDetailsAusblenden
+Gift 40 Arten in 8 Gruppen. Gruppe öffnen für Verhalten, Vorbeugung und Erste Hilfe. Stand 2026-12-04.
+ Art  Chinese Green Tree Viper LC Trimeresurus stejnegeri · Squamata · Viperidae Trimeresurus stejnegeri is a species of venomous pit viper endemic to Asia. Two subspecies are currently recognized, includi
+Pflanzen 969 Pflanzenarten aus 3.219 Nachweisen in Phong Nha–Kẻ Bàng. Stand 2026-12-04.
+ Bilder {"n":6,"mit":6}
+Fehlgeschlagene Abrufe {"de.wikipedia.org 404":7,"en.wikipedia.org 404":3}
