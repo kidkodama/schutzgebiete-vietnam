@@ -1,0 +1,40 @@
+=== hue-ipad
+st-natur 77 Einträge geladen.
+st-voegel Vogelsichtungen: 18.468 an 775 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-schlangen Schlangensichtungen: 118 an 88 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-wdpa 12 Gebiete geladen.
+st-stadt 1752 Straßenabschnitte geladen.
+st-orte Sehenswertes: 391 · Alltag: 162 · Viertel und Verkehr: 261
+Zähler {"park":16,"garten":0,"wasser":57,"zoo":0,"reservat":4,"voegel":775,"schlangen":88,"wdpa":12,"ruhig":0,"routen":0,"wege":2807,"viertel":251,"strasse":1752,"verkehr":10,"bahn":0,"sehen":390,"markt":35,"gesund":43,"amt":22,"unterkunft":62}
+Gipfel KEIN POPUP
+Wandern 0 Wanderrouten · 173 unbenannte Pfade ab 1 km · 19 benannte Wege, 2.807 Wegstücke insgesamt. Eintrag antippen: Weg wird auf der Karte hervorgehoben, mit GPX-Datei und Details.
+Banner Phùng Quán0,8 km · Schwierigkeit nicht angegebenQuelle: OpenStreetMapGPX speichernDetailsAusblenden
+Gift 68 Arten in 8 Gruppen. Gruppe öffnen für Verhalten, Vorbeugung und Erste Hilfe. Stand 2026-12-12.
+ Art  Trimeresurus vogeli LC Trimeresurus vogeli · Squamata · Viperidae Trimeresurus vogeli ist eine Vipernart aus der Gattung der Bambusottern, die auf der Indochinesischen Halbinsel verbreitet ist. Sie w
+Pflanzen 1.000 Pflanzenarten aus 5.903 Nachweisen um Huế. Stand 2026-12-12.
+ Bilder {"n":4,"mit":4}
+Meer 63 Arten aus Meer und Küste (Fische auch aus Flüssen und Lagunen), davon 4 gefährdet (IUCN VU, EN, CR) und 0 giftig oder gefährlich. Stand 2026-12-14.
+ Gruppen ["Giftige Arten: keine gemeldet, was nicht heißt, dass es keine gibt0 Arten","Quallen0 Arten","Seeschlangen0 Arten","Korallen und Anemonen1 Art","Fische55 Arten","Haie und Rochen0 Arten","Meeresschildkröten0 Arten","Wale, Delfine und Seekühe7 Arten","Seeigel, Seesterne und Seegurken0 Arten","Tintenfische, Kegelschnecken und Nacktschnecken0 Arten"]
+ Art  Spheractis cheungae NE Spheractis cheungae · Anthozoa · Actiniaria · Actiniidae Anthozoa · Actiniaria · Actiniidae. IUCN-Status: NE. Steckbrieftext liegt in Wikipedia nicht vor. 1 Nachweis im Gebiet 
+ Banner Spheractis cheungae1 Sichtungen an 1 Stellen. Punkt antippen für Datum und Quelle.Quelle: GBIF.orgAusblenden
+Fehlgeschlagene Abrufe {"de.wikipedia.org 404":6,"en.wikipedia.org 404":3}
+=== hue-iphone
+st-natur 77 Einträge geladen.
+st-voegel Vogelsichtungen: 18.468 an 775 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-schlangen Schlangensichtungen: 118 an 88 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-wdpa 12 Gebiete geladen.
+st-stadt 1752 Straßenabschnitte geladen.
+st-orte Sehenswertes: 391 · Alltag: 162 · Viertel und Verkehr: 261
+Zähler {"park":16,"garten":0,"wasser":57,"zoo":0,"reservat":4,"voegel":775,"schlangen":88,"wdpa":12,"ruhig":0,"routen":0,"wege":2807,"viertel":251,"strasse":1752,"verkehr":10,"bahn":0,"sehen":390,"markt":35,"gesund":43,"amt":22,"unterkunft":62}
+Gipfel KEIN POPUP
+Wandern 0 Wanderrouten · 173 unbenannte Pfade ab 1 km · 19 benannte Wege, 2.807 Wegstücke insgesamt. Eintrag antippen: Weg wird auf der Karte hervorgehoben, mit GPX-Datei und Details.
+Banner Phùng Quán0,8 km · Schwierigkeit nicht angegebenQuelle: OpenStreetMapGPX speichernDetailsAusblenden
+Gift 68 Arten in 8 Gruppen. Gruppe öffnen für Verhalten, Vorbeugung und Erste Hilfe. Stand 2026-12-12.
+ Art  Trimeresurus vogeli LC Trimeresurus vogeli · Squamata · Viperidae Trimeresurus vogeli ist eine Vipernart aus der Gattung der Bambusottern, die auf der Indochinesischen Halbinsel verbreitet ist. Sie w
+Pflanzen 1.000 Pflanzenarten aus 5.903 Nachweisen um Huế. Stand 2026-12-12.
+ Bilder {"n":4,"mit":4}
+Meer 63 Arten aus Meer und Küste (Fische auch aus Flüssen und Lagunen), davon 4 gefährdet (IUCN VU, EN, CR) und 0 giftig oder gefährlich. Stand 2026-12-14.
+ Gruppen ["Giftige Arten: keine gemeldet, was nicht heißt, dass es keine gibt0 Arten","Quallen0 Arten","Seeschlangen0 Arten","Korallen und Anemonen1 Art","Fische55 Arten","Haie und Rochen0 Arten","Meeresschildkröten0 Arten","Wale, Delfine und Seekühe7 Arten","Seeigel, Seesterne und Seegurken0 Arten","Tintenfische, Kegelschnecken und Nacktschnecken0 Arten"]
+ Art  Spheractis cheungae NE Spheractis cheungae · Anthozoa · Actiniaria · Actiniidae Anthozoa · Actiniaria · Actiniidae. IUCN-Status: NE. Steckbrieftext liegt in Wikipedia nicht vor. 1 Nachweis im Gebiet 
+ Banner Spheractis cheungae1 Sichtungen an 1 Stellen. Punkt antippen für Datum und Quelle.Quelle: GBIF.orgAusblenden
+Fehlgeschlagene Abrufe {"de.wikipedia.org 404":5,"en.wikipedia.org 404":2}

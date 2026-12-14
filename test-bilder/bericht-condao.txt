@@ -1,0 +1,40 @@
+=== condao-ipad
+st-natur 9 Einträge geladen.
+st-voegel Vogelsichtungen: 1.146 an 118 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-schlangen Schlangensichtungen: 41 an 27 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-wdpa 3 Gebiete geladen.
+st-stadt 77 Straßenabschnitte geladen.
+st-orte Sehenswertes: 48 · Alltag: 14 · Viertel und Verkehr: 13
+Zähler {"park":6,"garten":0,"wasser":2,"zoo":0,"reservat":1,"voegel":118,"schlangen":27,"wdpa":3,"ruhig":0,"routen":0,"wege":131,"viertel":12,"strasse":77,"verkehr":1,"bahn":0,"sehen":48,"markt":5,"gesund":2,"amt":7,"unterkunft":0}
+Gipfel KEIN POPUP
+Wandern 0 Wanderrouten · 5 unbenannte Pfade ab 1 km · 0 benannte Wege, 131 Wegstücke insgesamt. Eintrag antippen: Weg wird auf der Karte hervorgehoben, mit GPX-Datei und Details.
+Banner Unbenannter Pfad bei Núi Chúa6 km · Schwierigkeit nicht angegebenQuelle: OpenStreetMapGPX speichernDetailsAusblenden
+Gift 11 Arten in 8 Gruppen. Gruppe öffnen für Verhalten, Vorbeugung und Erste Hilfe. Stand 2026-12-14.
+ Art  Zwerghonigbiene NE Apis florea · Insecta · Hymenoptera · Apidae Die Zwerghonigbiene ist eine der acht in Asien vorkommenden Arten aus der Gattung der Honigbienen (Apis). Sie wurde bereits 1787 durch 
+Pflanzen 126 Pflanzenarten aus 253 Nachweisen auf Côn Đảo. Stand 2026-12-14.
+ Bilder {"n":0,"mit":0}
+Meer 238 Arten aus Meer und Küste (Fische auch aus Flüssen und Lagunen), davon 11 gefährdet (IUCN VU, EN, CR) und 29 giftig oder gefährlich. Stand 2026-12-14.
+ Gruppen ["Giftige und gefährliche Arten29 Arten","Quallen0 Arten","Seeschlangen0 Arten","Korallen und Anemonen17 Arten","Fische164 Arten","Haie und Rochen7 Arten","Meeresschildkröten3 Arten","Wale, Delfine und Seekühe5 Arten","Seeigel, Seesterne und Seegurken14 Arten","Tintenfische, Kegelschnecken und Nacktschnecken28 Arten"]
+ Art  False Virgin Cone LC Conus emaciatus · Gastropoda · Neogastropoda · Conidae Conus emaciatus, common name the false virgin cone, is a species of sea snail, a marine gastropod mollusk in the family Con
+ Banner False Virgin Cone3 Sichtungen an 1 Stellen. Punkt antippen für Datum und Quelle.Quelle: GBIF.orgAusblenden
+Fehlgeschlagene Abrufe {"de.wikipedia.org 404":3}
+=== condao-iphone
+st-natur 9 Einträge geladen.
+st-voegel Vogelsichtungen: 1.146 an 118 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-schlangen Schlangensichtungen: 41 an 27 Stellen, alle Jahre. Punkt antippen für Arten und Quellen. Quelle: GBIF.org.
+st-wdpa 3 Gebiete geladen.
+st-stadt 77 Straßenabschnitte geladen.
+st-orte Sehenswertes: 48 · Alltag: 14 · Viertel und Verkehr: 13
+Zähler {"park":6,"garten":0,"wasser":2,"zoo":0,"reservat":1,"voegel":118,"schlangen":27,"wdpa":3,"ruhig":0,"routen":0,"wege":131,"viertel":12,"strasse":77,"verkehr":1,"bahn":0,"sehen":48,"markt":5,"gesund":2,"amt":7,"unterkunft":0}
+Gipfel KEIN POPUP
+Wandern 0 Wanderrouten · 5 unbenannte Pfade ab 1 km · 0 benannte Wege, 131 Wegstücke insgesamt. Eintrag antippen: Weg wird auf der Karte hervorgehoben, mit GPX-Datei und Details.
+Banner Unbenannter Pfad bei Núi Chúa6 km · Schwierigkeit nicht angegebenQuelle: OpenStreetMapGPX speichernDetailsAusblenden
+Gift 11 Arten in 8 Gruppen. Gruppe öffnen für Verhalten, Vorbeugung und Erste Hilfe. Stand 2026-12-14.
+ Art  Zwerghonigbiene NE Apis florea · Insecta · Hymenoptera · Apidae Die Zwerghonigbiene ist eine der acht in Asien vorkommenden Arten aus der Gattung der Honigbienen (Apis). Sie wurde bereits 1787 durch 
+Pflanzen 126 Pflanzenarten aus 253 Nachweisen auf Côn Đảo. Stand 2026-12-14.
+ Bilder {"n":0,"mit":0}
+Meer 238 Arten aus Meer und Küste (Fische auch aus Flüssen und Lagunen), davon 11 gefährdet (IUCN VU, EN, CR) und 29 giftig oder gefährlich. Stand 2026-12-14.
+ Gruppen ["Giftige und gefährliche Arten29 Arten","Quallen0 Arten","Seeschlangen0 Arten","Korallen und Anemonen17 Arten","Fische164 Arten","Haie und Rochen7 Arten","Meeresschildkröten3 Arten","Wale, Delfine und Seekühe5 Arten","Seeigel, Seesterne und Seegurken14 Arten","Tintenfische, Kegelschnecken und Nacktschnecken28 Arten"]
+ Art  False Virgin Cone LC Conus emaciatus · Gastropoda · Neogastropoda · Conidae Conus emaciatus, common name the false virgin cone, is a species of sea snail, a marine gastropod mollusk in the family Con
+ Banner False Virgin Cone3 Sichtungen an 1 Stellen. Punkt antippen für Datum und Quelle.Quelle: GBIF.orgAusblenden
+Fehlgeschlagene Abrufe {"de.wikipedia.org 404":1}
