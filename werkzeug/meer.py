@@ -88,6 +88,10 @@ def schluessel_lose(name, rang):
     for x in s.get("results", []):
         if x.get("canonicalName") == name and x.get("rank") == rang and x.get("taxonomicStatus") == "ACCEPTED":
             print(" über Suche gefunden:", name, rang, x["key"]); return x["key"]
+    # bekannte Backbone-Schlüssel, nur verwenden, wenn GBIF den Namen bestätigt
+    fest = {"Actinopterygii": 204}.get(name)
+    if fest and (hole(f"/species/{fest}") or {}).get("canonicalName") == name:
+        print(" fester Schlüssel bestätigt:", name, fest); return fest
     print(" nicht gefunden:", name, rang, m.get("matchType")); return None
 alle, gesamt = [], {}
 for gid, taxa in GRUPPEN:
