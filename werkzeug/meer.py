@@ -93,9 +93,19 @@ def schluessel_lose(name, rang):
     if fest and (hole(f"/species/{fest}") or {}).get("canonicalName") == name:
         print(" fester Schlüssel bestätigt:", name, fest); return fest
     print(" nicht gefunden:", name, rang, m.get("matchType")); return None
+def fischklassen():
+    """Fischklassen so, wie GBIF sie im Ausschnitt tatsächlich führt (Chordata = 44)."""
+    antw = hole("/occurrence/search", taxonKey=44, **RAUM, limit=0, facet="classKey", facetLimit=50) or {}
+    keys = []
+    for c in (antw.get("facets") or [{}])[0].get("counts", []):
+        nm = (hole(f"/species/{c['name']}") or {}).get("canonicalName")
+        print(" Chordata-Klasse im Ausschnitt:", nm, c["name"], c["count"])
+        if nm in ("Actinopterygii", "Teleostei", "Sarcopterygii", "Cladistia", "Chondrostei", "Holostei", "Myxini", "Petromyzonti"): keys.append(int(c["name"]))
+    return keys
+FISCH = fischklassen()
 alle, gesamt = [], {}
 for gid, taxa in GRUPPEN:
-    schl = [k for k in (schluessel_lose(n, r) for n, r in taxa) if k]
+    schl = FISCH if gid == "fische" else [k for k in (schluessel_lose(n, r) for n, r in taxa) if k]
     if not schl: continue
     a, n = arten_fuer(schl, 1500)
     print("Gruppe", gid, "Arten", len(a), "Nachweise", n)
