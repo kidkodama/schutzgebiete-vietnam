@@ -30,7 +30,7 @@ const URL_ = `https://kidkodama.github.io/schutzgebiete-vietnam/${ORT}/?t=` + Da
     if (await p.locator('#ansichten .tab[data-a=gift]').count()) {
       await p.locator('#ansichten .tab[data-a=gift]').click(); await p.waitForSelector('#a-gift details', { timeout: 30000 });
       console.log('Gift', await p.textContent('#a-gift .vsub'));
-      await p.locator('#a-gift details summary').first().click(); await p.locator('#a-gift .va').first().click();
+      await p.locator('#a-gift details:has(.va) summary').first().click(); await p.locator('#a-gift details[open] .va').first().click();
       await p.waitForSelector('#a-gift .vk', { timeout: 30000 }); await p.waitForTimeout(2500);
       console.log(' Art', (await p.textContent('#a-gift .vd')).replace(/\s+/g, ' ').slice(0, 200));
       await p.screenshot({ path: `test-bilder/${nm}-5-gift.png` });
@@ -39,6 +39,16 @@ const URL_ = `https://kidkodama.github.io/schutzgebiete-vietnam/${ORT}/?t=` + Da
       await p.locator('#a-pflanzen .chip[data-g=rhodo]').click(); await p.locator('#a-pflanzen .pgrid').scrollIntoViewIfNeeded(); await p.waitForTimeout(8000);
       console.log(' Bilder', JSON.stringify(await p.$$eval('#a-pflanzen img.bild', x => ({ n: x.length, mit: x.filter(i => i.getAttribute('src') && i.naturalWidth > 0).length }))));
       await p.screenshot({ path: `test-bilder/${nm}-6-pflanzen.png` });
+      if (await p.locator('#ansichten .tab[data-a=meer]').count()) {
+        await p.locator('#ansichten .tab[data-a=meer]').click(); await p.waitForFunction(() => /Meeresarten|nicht geladen/.test(document.querySelector('#a-meer .vsub').textContent), { timeout: 30000 });
+        console.log('Meer', await p.textContent('#a-meer .vsub'));
+        console.log(' Gruppen', JSON.stringify(await p.$$eval('#a-meer .vliste:not(.mgefahr) summary', x => x.map(y => y.textContent.replace(/\s+/g, ' ').trim()))));
+        await p.locator('#a-meer .vliste:not(.mgefahr) details[open] .va').first().click(); await p.waitForSelector('#a-meer .vk', { timeout: 30000 }); await p.waitForTimeout(2500);
+        console.log(' Art', (await p.textContent('#a-meer .vd')).replace(/\s+/g, ' ').slice(0, 200));
+        await p.locator('#a-meer .vk').click(); await p.waitForTimeout(5000);
+        console.log(' Banner', (await p.textContent('.vbanner')).replace(/\s+/g, ' ').slice(0, 160));
+        await p.screenshot({ path: `test-bilder/${nm}-7-meer.png` });
+      }
     }
     console.log('Fehlgeschlagene Abrufe', JSON.stringify(fehl));
     await b.close();
