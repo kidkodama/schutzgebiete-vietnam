@@ -1208,10 +1208,10 @@ async function meerLaden(){
     const zeichne=()=>{ const s=M.el.querySelector('.vq').value.trim().toLowerCase();
       if(s.length>=2){ host.innerHTML=meerGruppe('Treffer',M.arten.filter(a=>[a.de,a.en,a.vi,a.sci,a.f,a.g].some(x=>x&&x.toLowerCase().includes(s))),true); return; }
       const gift=M.arten.filter(a=>meerGift(a)).sort((a,b)=>meerGift(b)[0]-meerGift(a)[0]||b.n-a.n);
-      host.innerHTML=meerGruppe('Giftige und gefährliche Arten',gift,true)+MEERGRUPPEN.map(([id,t])=>meerGruppe(t,M.arten.filter(a=>a.gruppe===id),false)).join(''); };
+      host.innerHTML=meerGruppe(gift.length?'Giftige und gefährliche Arten':'Giftige Arten: keine gemeldet, was nicht heißt, dass es keine gibt',gift,gift.length>0)+MEERGRUPPEN.map(([id,t],i)=>{const l=M.arten.filter(a=>a.gruppe===id);return meerGruppe(t,l,!gift.length&&l.length>0&&MEERGRUPPEN.findIndex(([j])=>M.arten.some(a=>a.gruppe===j))===i);}).join(''); };
     M.el.querySelector('.vq').addEventListener('input',zeichne); zeichne();
     const gef=M.arten.filter(a=>THREAT.includes(a.ic)).length;
-    sub.innerHTML=`${VZAHL.format(M.arten.length)} Meeresarten, davon ${gef} gefährdet (IUCN VU, EN, CR) und ${M.arten.filter(a=>meerGift(a)).length} giftig oder gefährlich. Stand ${esc(r.daten.stand)}.`;
+    sub.innerHTML=`${VZAHL.format(M.arten.length)} Arten aus Meer und Küste (Fische auch aus Flüssen und Lagunen), davon ${gef} gefährdet (IUCN VU, EN, CR) und ${M.arten.filter(a=>meerGift(a)).length} giftig oder gefährlich. Stand ${esc(r.daten.stand)}.`;
     host.addEventListener('click',async e=>{
       const knopf=e.target.closest('.vk'); if(knopf){ vAufKarte(M.cfg,M.arten.find(a=>a.k===+knopf.dataset.k)); return; }
       const z=e.target.closest('.va'); if(!z) return;

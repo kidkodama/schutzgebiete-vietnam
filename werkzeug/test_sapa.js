@@ -40,7 +40,7 @@ const URL_ = `https://kidkodama.github.io/schutzgebiete-vietnam/${ORT}/?t=` + Da
       console.log(' Bilder', JSON.stringify(await p.$$eval('#a-pflanzen img.bild', x => ({ n: x.length, mit: x.filter(i => i.getAttribute('src') && i.naturalWidth > 0).length }))));
       await p.screenshot({ path: `test-bilder/${nm}-6-pflanzen.png` });
       if (await p.locator('#ansichten .tab[data-a=meer]').count()) {
-        await p.locator('#ansichten .tab[data-a=meer]').click(); await p.waitForFunction(() => /Meeresarten|nicht geladen/.test(document.querySelector('#a-meer .vsub').textContent), { timeout: 30000 });
+        await p.locator('#ansichten .tab[data-a=meer]').click(); await p.waitForFunction(() => /Arten aus Meer|nicht geladen/.test(document.querySelector('#a-meer .vsub').textContent), { timeout: 30000 });
         console.log('Meer', await p.textContent('#a-meer .vsub'));
         console.log(' Gruppen', JSON.stringify(await p.$$eval('#a-meer .vliste:not(.mgefahr) summary', x => x.map(y => y.textContent.replace(/\s+/g, ' ').trim()))));
         await p.locator('#a-meer .vliste:not(.mgefahr) details[open] .va').first().click(); await p.waitForSelector('#a-meer .vk', { timeout: 30000 }); await p.waitForTimeout(2500);
