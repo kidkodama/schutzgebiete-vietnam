@@ -45,7 +45,7 @@ async function meerLaden(){
   if(M.arten) return;
   M.el.innerHTML=`<div class="pad"><h1>Meer: Arten und Gefahren</h1><div class="sub vsub">Liste wird geladen …</div></div>
     <div class="warnung"><b>Notruf in Vietnam: 115.</b> Die Erste-Hilfe-Schritte stammen aus australischen Leitlinien, weil es für Vietnam keine vergleichbaren gibt. Sie sind keine medizinische Beratung. Nach jedem ernsten Stich oder Biss ins Krankenhaus.</div>
-    <div class="pad" style="padding-bottom:0"><b style="font-size:13px">Giftig im Meer</b></div><div class="mgefahr"></div>
+    <div class="pad" style="padding-bottom:0"><b style="font-size:13px">Giftig im Meer</b></div><div class="vliste mgefahr"></div>
     <div class="pad" style="padding-bottom:0"><b style="font-size:13px">Nachgewiesene Arten</b><div class="sub">Art antippen für Bild, Text und Fundorte auf der Karte.</div></div>
     <input class="vq" placeholder="Art suchen: deutsch, englisch, vietnamesisch, lateinisch" autocomplete="off">
     <div class="vliste"></div>
@@ -54,7 +54,7 @@ async function meerLaden(){
   M.el.querySelector('.mgefahr').innerHTML=MEERGEFAHR.map(g=>`<details><summary>${esc(g.titel)}<span class="stufe s${g.stufe}">${esc(g.stufeText)}</span><small></small><span></span></summary>
     <div class="gtext">${esc(g.text)}<h4>Vorbeugen</h4><ul>${g.vorbeugen.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h4>Erste Hilfe</h4><ul>${g.hilfe.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
     ${g.hinweis?`<p style="margin:8px 0 0 0;color:var(--muted)">${esc(g.hinweis)}</p>`:''}<div class="q">Quellen: ${g.quellen.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(' · ')}</div></div></details>`).join('');
-  const sub=M.el.querySelector('.vsub'), host=M.el.querySelector('.vliste');
+  const sub=M.el.querySelector('.vsub'), host=M.el.querySelector('.vliste:not(.mgefahr)');
   try{ const r=await laden('meer',()=>holeDatei('meer'));
     M.arten=r.daten.arten.filter(a=>!/ spec$/.test(a.sci)).map(a=>({...a,ic:CODE[a.iucn]||'NE'}));
     const zeichne=()=>{ const s=M.el.querySelector('.vq').value.trim().toLowerCase();
