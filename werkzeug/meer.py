@@ -101,6 +101,14 @@ def fischklassen():
         nm = (hole(f"/species/{c['name']}") or {}).get("canonicalName")
         print(" Chordata-Klasse im Ausschnitt:", nm, c["name"], c["count"])
         if nm in ("Actinopterygii", "Teleostei", "Sarcopterygii", "Cladistia", "Chondrostei", "Holostei", "Myxini", "Petromyzonti"): keys.append(int(c["name"]))
+    if keys: return keys
+    # GBIF ordnet Knochenfische teils keiner Klasse zu: dann über die Ordnungen gehen
+    nicht = {"Aves", "Mammalia", "Squamata", "Amphibia", "Testudines", "Crocodylia", "Reptilia", "Elasmobranchii", "Holocephali", "Ascidiacea", "Thaliacea", "Appendicularia", "Leptocardii"}
+    antw = hole("/occurrence/search", taxonKey=44, **RAUM, limit=0, facet="orderKey", facetLimit=200) or {}
+    for c in (antw.get("facets") or [{}])[0].get("counts", []):
+        s = hole(f"/species/{c['name']}") or {}
+        if s.get("class") not in nicht and s.get("canonicalName") not in nicht:
+            print(" Fischordnung im Ausschnitt:", s.get("canonicalName"), s.get("class"), c["count"]); keys.append(int(c["name"]))
     return keys
 FISCH = fischklassen()
 alle, gesamt = [], {}
