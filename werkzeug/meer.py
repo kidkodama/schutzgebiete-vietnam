@@ -83,6 +83,11 @@ GRUPPEN = [
 def schluessel_lose(name, rang):
     m = hole("/species/match", name=name, rank=rang, strict="true") or {}
     if m.get("usageKey") and m.get("matchType") == "EXACT": return m["usageKey"]
+    # zweiter Versuch im GBIF-Backbone über die Suche, nur bei genau gleichem Namen und Rang
+    s = hole("/species/search", q=name, rank=rang, datasetKey="d7dddbf4-2cf0-4f39-9b2a-bb099caae36c", limit=20) or {}
+    for x in s.get("results", []):
+        if x.get("canonicalName") == name and x.get("rank") == rang and x.get("taxonomicStatus") == "ACCEPTED":
+            print(" über Suche gefunden:", name, rang, x["key"]); return x["key"]
     print(" nicht gefunden:", name, rang, m.get("matchType")); return None
 alle, gesamt = [], {}
 for gid, taxa in GRUPPEN:
