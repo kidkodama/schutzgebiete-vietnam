@@ -1,0 +1,23 @@
+name: Meeresarten holen
+on:
+  push:
+    paths: ['.github/workflows/meer.yml','werkzeug/meer.py']
+  schedule:
+    - cron: '25 6 * * 0'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 werkzeug/meer.py condao 8.55,8.83 106.48,106.78
+          python3 werkzeug/meer.py hue 15.95,16.62 107.40,107.98
+      - run: |
+          git config user.name "meer-daten"
+          git config user.email "meer-daten@users.noreply.github.com"
+          git add condao/daten/meer.json hue/daten/meer.json
+          git diff --cached --quiet || { git commit -m "Meeresarten aktualisiert"; git pull --rebase origin main; git push; }
